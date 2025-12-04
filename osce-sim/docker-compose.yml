@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  redis-stack:
+    image: redis/redis-stack:latest
+    container_name: osce-redis
+    ports:
+      - "6379:6379"
+      - "8001:8001"  # RedisInsight UI
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  osce-app:
+    build: .
+    container_name: osce-training
+    ports:
+      - "7890:7890"
+    environment:
+      - REDIS_URL=redis://redis-stack:6379
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - DIFFERENTIAL_CSV=/app/data/expanded_symptom_checker.csv
+    depends_on:
+      redis-stack:
+        condition: service_healthy
+    volumes:
+      - ./data:/app/data:ro
+    restart: unless-stopped
+
+volumes:
+  redis_data:

@@ -1,0 +1,42 @@
+interaction_type,question_variant,doctor_action,patient_response,clinical_notes,response_accuracy_level
+Chief_Complaint,1,What brings you in today?,My stomach hurts real bad. It started around my belly button but now it's down here on my right side.,Classic migration pattern for appendicitis,4th_grade_patient
+Chief_Complaint,2,What can I help you with?,I got this bad pain in my belly. It's been getting worse all day.,Progressive abdominal pain requiring evaluation,4th_grade_patient
+Chief_Complaint,3,What's bothering you?,My side hurts. Right here. (Points to RLQ) It hurts to move.,Right lower quadrant pain; concerning for appendicitis,4th_grade_patient
+HPI_Onset,1,When did this start?,Started yesterday. First it was just around my belly button. Now it moved to my right side.,Pain migration from periumbilical to RLQ; classic for appendicitis,4th_grade_patient
+HPI_Onset,2,How long have you had this pain?,Since yesterday afternoon. Maybe 18 hours or so.,Subacute presentation typical of appendicitis,4th_grade_patient
+HPI_Onset,3,When did you first notice this?,Yesterday after lunch I started feeling sick. The pain got worse overnight.,Progressive symptoms over 12-24 hours,4th_grade_patient
+HPI_Location,1,Where exactly does it hurt?,Right here on my right side low down. (Points to McBurney's point),Pain localized to RLQ at McBurney's point,4th_grade_patient
+HPI_Location,2,Can you point to where the pain is?,It started up here by my belly button but now it's down here on the right.,Demonstrates classic migration pattern,4th_grade_patient
+HPI_Location,3,Show me where it hurts the most,Right here. About halfway between my belly button and my hip bone on the right.,McBurney's point tenderness,4th_grade_patient
+HPI_Character,1,Can you describe the pain?,It's a sharp pain. Like something is poking me from inside.,Sharp localized pain; peritoneal irritation,4th_grade_patient
+HPI_Character,2,What does the pain feel like?,At first it was just achy. Now it's real sharp and it hurts to move.,Evolution from visceral to parietal pain,4th_grade_patient
+HPI_Character,3,Tell me more about the sensation,It's constant now. Every time I move or cough it gets way worse.,Movement exacerbates pain; peritonitis signs,4th_grade_patient
+HPI_Severity,1,On a scale of 1-10 how bad is it?,It's like a 7 or 8. It's getting worse not better.,Moderate to severe and progressive,4th_grade_patient
+HPI_Severity,2,How severe is this pain?,Pretty bad. I can't stand up straight. Have to walk bent over.,Severe enough to affect posture and gait,4th_grade_patient
+HPI_Aggravating,1,What makes it worse?,Moving makes it way worse. Coughing hurts real bad too.,Peritoneal signs; pain with movement,4th_grade_patient
+HPI_Aggravating,2,Does anything bring on the pain?,Walking and going over bumps in the car. Even just breathing deep hurts.,Classic peritoneal irritation symptoms,4th_grade_patient
+HPI_Relieving,1,Does anything help the pain?,Laying real still helps a little. Nothing really makes it go away.,Positional relief with immobility,4th_grade_patient
+HPI_Relieving,2,What makes it better?,Not moving. I tried just laying curled up on my side.,Fetal position often preferred,4th_grade_patient
+HPI_Associated,1,Any nausea or vomiting?,Yeah I threw up twice. Don't feel like eating nothing.,Nausea and vomiting; common with appendicitis,4th_grade_patient
+HPI_Associated,2,Have you had any appetite?,No I don't want to eat. The thought of food makes me sick.,Anorexia; nearly universal in appendicitis,4th_grade_patient
+HPI_Associated,3,Any fever?,I felt hot last night. My wife said I felt warm.,Low-grade fever; typical early appendicitis,4th_grade_patient
+HPI_Associated,4,Any diarrhea or constipation?,I had a little diarrhea this morning. Just once though.,Occasional loose stool; can occur with pelvic appendix,4th_grade_patient
+HPI_Associated,5,Any changes in bowel movements?,Haven't really gone since the pain started. Don't want to push cause it hurts.,Constipation common; reluctance to bear down,4th_grade_patient
+HPI_Associated,6,Any burning with urination?,No it don't burn. Just the belly pain.,No urinary symptoms; helps exclude UTI,4th_grade_patient
+PMH,1,Do you have any medical problems?,No I'm usually healthy. Don't take no medicines.,Previously healthy; no significant PMH,4th_grade_patient
+PMH,2,Ever had surgery before?,No I never had surgery before.,No prior abdominal surgery,4th_grade_patient
+PMH,3,Any stomach problems in the past?,No I got a strong stomach usually. Never had nothing like this before.,No history of GI disease,4th_grade_patient
+Social,1,When did you last eat?,Yesterday around dinner time. Haven't wanted to eat since.,NPO since symptom onset; relevant for surgery,4th_grade_patient
+Social,2,Have you eaten today?,No I can't eat nothing. Makes me feel like throwing up.,Continued anorexia,4th_grade_patient
+ROS_Constitutional,1,Any chills?,Yeah I got the chills last night. Was shaking under the covers.,Chills with low-grade fever,4th_grade_patient
+ROS_GU,1,Any blood in your urine?,No my pee looks normal. Yellow like always.,No hematuria; helps exclude kidney stone,4th_grade_patient
+ROS_GU_Female,1,When was your last period?,About 2 weeks ago. I'm regular.,Rules out ectopic pregnancy timing,4th_grade_patient
+ROS_GU_Female,2,Any chance you could be pregnant?,No I don't think so. We use protection.,Low probability of pregnancy,4th_grade_patient
+PE_Abdomen,1,I'm going to press on your belly - tell me where it hurts,OW! Right there! That's where it hurts the most. (At McBurney's point),Maximal tenderness at McBurney's point,4th_grade_patient
+PE_Abdomen,2,Does it hurt when I press here? (Away from RLQ),That's okay. Doesn't hurt as much there.,Localized rather than diffuse tenderness,4th_grade_patient
+PE_Rebound,1,Does it hurt when I let go?,YES! When you let go hurts worse than when you push.,Positive rebound tenderness; peritonitis,4th_grade_patient
+PE_Rovsing,1,Does it hurt here when I push on the left side?,Yeah that makes the right side hurt more. How come?,Positive Rovsing's sign,4th_grade_patient
+PE_Psoas,1,Does it hurt when you lift your right leg against my hand?,Ow yeah that makes it hurt in my belly.,Positive psoas sign; retrocecal appendix,4th_grade_patient
+PE_Obturator,1,Does it hurt when I rotate your hip like this?,Yeah that hurts in my lower belly.,Positive obturator sign; pelvic appendix,4th_grade_patient
+PE_General,1,Can you walk for me?,Yeah but I have to walk slow and bent over. Hurts to stand straight.,Antalgic gait with flexed posture,4th_grade_patient
+PE_General,2,Can you jump up and down?,No way! Just taking a step hurts. Jumping would kill me.,Unable to hop; positive heel drop sign,4th_grade_patient

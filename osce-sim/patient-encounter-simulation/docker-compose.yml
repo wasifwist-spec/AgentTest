@@ -1,0 +1,50 @@
+# Patient Encounter Simulation - Docker Compose
+# Medical Interview Training with Bayesian Differential Diagnosis
+
+services:
+  # Redis Stack for semantic caching and vector search
+  redis:
+    image: redis/redis-stack:latest
+    container_name: patient-sim-redis
+    ports:
+      - "6379:6379"
+      - "8001:8001"  # RedisInsight web UI
+    volumes:
+      - redis_data:/data
+    environment:
+      - REDIS_ARGS=--save 60 1 --loglevel warning
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Patient Encounter Simulation Application
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: patient-encounter-sim
+    ports:
+      - "7860:7860"
+    environment:
+      - REDIS_URL=redis://redis:6379
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - PYTHONUNBUFFERED=1
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    volumes:
+      # Mount cases directory for easy case updates
+      - ./cases:/app/cases:ro
+      - ./bells_palsy_case.csv:/app/bells_palsy_case.csv:ro
+
+volumes:
+  redis_data:
+    driver: local
+
+networks:
+  default:
+    name: patient-sim-network

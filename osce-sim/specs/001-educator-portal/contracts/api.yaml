@@ -1,0 +1,784 @@
+openapi: 3.0.3
+info:
+  title: EdAI Educator Portal API
+  description: |
+    REST API for the EdAI Educator Portal - an AI-powered educational content generation platform
+    for medical educators.
+
+    **Authentication**: All endpoints except `/auth/*` require JWT token in Authorization header.
+
+    **Rate Limits**: 100 requests/minute per IP address.
+
+    **Base URL**: `https://api.edai-portal.com/v1`
+  version: 1.0.0
+  contact:
+    name: EdAI Support
+    email: support@edai-portal.com
+
+servers:
+  - url: https://api.edai-portal.com/v1
+    description: Production server
+  - url: http://localhost:8000/v1
+    description: Development server
+
+security:
+  - BearerAuth: []
+
+tags:
+  - name: Authentication
+    description: User authentication and session management
+  - name: Content Generation
+    description: AI-powered worksheet and lesson plan generation
+  - name: Content Library
+    description: Content management, search, and organization
+  - name: Export
+    description: PDF and Word document export
+  - name: User Profile
+    description: Educator profile and preferences
+
+paths:
+  # ===== Authentication =====
+  /auth/register:
+    post:
+      tags: [Authentication]
+      summary: Register new educator account
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password, name]
+              properties:
+                email:
+                  type: string
+                  format: email
+                  example: "dr.smith@hospital.edu"
+                password:
+                  type: string
+                  format: password
+                  minLength: 8
+                  example: "SecurePass123!"
+                name:
+                  type: string
+                  example: "Dr. John Smith"
+                institution:
+                  type: string
+                  example: "City General Hospital"
+                specialty:
+                  type: string
+                  example: "Cardiology"
+      responses:
+        '201':
+          description: Account created successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '409':
+          description: Email already registered
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /auth/login:
+    post:
+      tags: [Authentication]
+      summary: Login with email and password
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email:
+                  type: string
+                  format: email
+                password:
+                  type: string
+                  format: password
+      responses:
+        '200':
+          description: Login successful
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+
+  /auth/logout:
+    post:
+      tags: [Authentication]
+      summary: Logout and invalidate session
+      responses:
+        '200':
+          description: Logout successful
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    example: "Logout successful"
+
+  /auth/refresh:
+    post:
+      tags: [Authentication]
+      summary: Refresh JWT token
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [refresh_token]
+              properties:
+                refresh_token:
+                  type: string
+      responses:
+        '200':
+          description: Token refreshed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthResponse'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+
+  # ===== Content Generation =====
+  /content/generate:
+    post:
+      tags: [Content Generation]
+      summary: Generate worksheet or lesson plan using AI
+      description: |
+        Generates educational content using OpenAI GPT-4o or Anthropic Claude.
+
+        **Performance**: Target < 30 seconds (SC-002: avg < 20 sec).
+
+        **Rate Limits**: 10 generations per hour per educator.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [type, topic, title]
+              properties:
+                type:
+                  type: string
+                  enum: [worksheet, lesson_plan]
+                  example: "worksheet"
+                topic:
+                  type: string
+                  example: "Cardiac Arrhythmias"
+                title:
+                  type: string
+                  example: "ECG Interpretation Quiz"
+                difficulty_level:
+                  type: string
+                  enum: [medical_student, intern, resident, fellow]
+                  example: "intern"
+                parameters:
+                  type: object
+                  description: Type-specific generation parameters
+                  properties:
+                    question_count:
+                      type: integer
+                      minimum: 5
+                      maximum: 50
+                      example: 10
+                    include_answer_key:
+                      type: boolean
+                      example: true
+                    session_duration_minutes:
+                      type: integer
+                      minimum: 15
+                      maximum: 240
+                      example: 60
+                    question_types:
+                      type: array
+                      items:
+                        type: string
+                        enum: [multiple_choice, short_answer, case_scenario]
+                      example: ["multiple_choice", "case_scenario"]
+      responses:
+        '202':
+          description: Generation started (returns immediately, poll /content/{id} for status)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  content_id:
+                    type: string
+                    format: uuid
+                  status:
+                    type: string
+                    example: "generating"
+                  estimated_time_seconds:
+                    type: integer
+                    example: 20
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '429':
+          $ref: '#/components/responses/RateLimitExceeded'
+
+  /content/{contentId}:
+    get:
+      tags: [Content Library]
+      summary: Get content by ID
+      parameters:
+        - $ref: '#/components/parameters/ContentId'
+      responses:
+        '200':
+          description: Content retrieved successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Content'
+        '404':
+          $ref: '#/components/responses/NotFound'
+
+    put:
+      tags: [Content Library]
+      summary: Update content
+      description: Updates content and increments version number (FR-011)
+      parameters:
+        - $ref: '#/components/parameters/ContentId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title:
+                  type: string
+                content:
+                  type: object
+                  description: Updated content JSONB
+                status:
+                  type: string
+                  enum: [draft, published, archived]
+      responses:
+        '200':
+          description: Content updated successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Content'
+        '404':
+          $ref: '#/components/responses/NotFound'
+
+    delete:
+      tags: [Content Library]
+      summary: Delete content
+      parameters:
+        - $ref: '#/components/parameters/ContentId'
+      responses:
+        '204':
+          description: Content deleted successfully
+        '404':
+          $ref: '#/components/responses/NotFound'
+
+  /content/{contentId}/versions:
+    get:
+      tags: [Content Library]
+      summary: Get version history
+      description: Returns last 5 versions (FR-011)
+      parameters:
+        - $ref: '#/components/parameters/ContentId'
+      responses:
+        '200':
+          description: Version history retrieved
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  versions:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ContentVersion'
+                  total:
+                    type: integer
+                    example: 12
+
+  /content/search:
+    get:
+      tags: [Content Library]
+      summary: Search content library
+      description: |
+        Full-text search across title, topic, and content.
+
+        **Performance**: Target < 2 seconds (SC-012).
+      parameters:
+        - name: q
+          in: query
+          description: Search query
+          required: true
+          schema:
+            type: string
+            example: "cardiology"
+        - name: type
+          in: query
+          description: Filter by content type
+          schema:
+            type: string
+            enum: [worksheet, lesson_plan]
+        - name: difficulty_level
+          in: query
+          schema:
+            type: string
+            enum: [medical_student, intern, resident, fellow]
+        - name: status
+          in: query
+          schema:
+            type: string
+            enum: [draft, published, archived]
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 20
+            maximum: 100
+        - name: offset
+          in: query
+          schema:
+            type: integer
+            default: 0
+      responses:
+        '200':
+          description: Search results
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  results:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ContentSummary'
+                  total:
+                    type: integer
+                  limit:
+                    type: integer
+                  offset:
+                    type: integer
+
+  /content/{contentId}/duplicate:
+    post:
+      tags: [Content Library]
+      summary: Duplicate content
+      description: Creates a copy with new ID and version 1
+      parameters:
+        - $ref: '#/components/parameters/ContentId'
+      responses:
+        '201':
+          description: Content duplicated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Content'
+
+  # ===== Export =====
+  /export/pdf:
+    post:
+      tags: [Export]
+      summary: Export content as PDF
+      description: |
+        Generates PDF using Puppeteer and uploads to Cloudflare R2.
+
+        **File Size**: Counted toward 500MB storage quota (FR-026).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [content_id]
+              properties:
+                content_id:
+                  type: string
+                  format: uuid
+                options:
+                  type: object
+                  properties:
+                    include_answer_key:
+                      type: boolean
+                      default: true
+                    page_format:
+                      type: string
+                      enum: [A4, Letter]
+                      default: "A4"
+      responses:
+        '202':
+          description: Export started (poll /export/{exportId} for status)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExportResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '507':
+          description: Storage quota exceeded
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /export/docx:
+    post:
+      tags: [Export]
+      summary: Export content as Word document
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [content_id]
+              properties:
+                content_id:
+                  type: string
+                  format: uuid
+      responses:
+        '202':
+          description: Export started
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExportResponse'
+
+  /export/{exportId}:
+    get:
+      tags: [Export]
+      summary: Get export status and download URL
+      parameters:
+        - name: exportId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Export details
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExportFile'
+        '404':
+          $ref: '#/components/responses/NotFound'
+
+  # ===== User Profile =====
+  /profile:
+    get:
+      tags: [User Profile]
+      summary: Get current user profile
+      responses:
+        '200':
+          description: Profile retrieved
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Educator'
+
+    put:
+      tags: [User Profile]
+      summary: Update user profile
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                institution:
+                  type: string
+                specialty:
+                  type: string
+                preferences:
+                  type: object
+      responses:
+        '200':
+          description: Profile updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Educator'
+
+  /profile/storage:
+    get:
+      tags: [User Profile]
+      summary: Get storage usage
+      description: Returns storage used and quota (FR-026, FR-027)
+      responses:
+        '200':
+          description: Storage info
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  used_bytes:
+                    type: integer
+                    example: 125829120
+                  quota_bytes:
+                    type: integer
+                    example: 524288000
+                  percent_used:
+                    type: number
+                    format: float
+                    example: 24.0
+                  warning_threshold_bytes:
+                    type: integer
+                    example: 419430400
+                  near_limit:
+                    type: boolean
+                    example: false
+
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  parameters:
+    ContentId:
+      name: contentId
+      in: path
+      required: true
+      description: Content UUID
+      schema:
+        type: string
+        format: uuid
+
+  schemas:
+    AuthResponse:
+      type: object
+      properties:
+        access_token:
+          type: string
+          example: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+        token_type:
+          type: string
+          example: "Bearer"
+        expires_in:
+          type: integer
+          description: Token expiration in seconds (3600 = 60 minutes)
+          example: 3600
+        refresh_token:
+          type: string
+        user:
+          $ref: '#/components/schemas/Educator'
+
+    Educator:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        email:
+          type: string
+          format: email
+        name:
+          type: string
+        institution:
+          type: string
+        specialty:
+          type: string
+        storage_used:
+          type: integer
+          description: Storage used in bytes
+        preferences:
+          type: object
+        status:
+          type: string
+          enum: [active, suspended, deleted]
+        created_at:
+          type: string
+          format: date-time
+
+    Content:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        educator_id:
+          type: string
+          format: uuid
+        type:
+          type: string
+          enum: [worksheet, lesson_plan]
+        title:
+          type: string
+        topic:
+          type: string
+        difficulty_level:
+          type: string
+          enum: [medical_student, intern, resident, fellow]
+        content:
+          type: object
+          description: JSONB content (schema varies by type)
+        metadata:
+          type: object
+          properties:
+            model_used:
+              type: string
+              example: "gpt-4o-2024-11-20"
+            tokens_input:
+              type: integer
+            tokens_output:
+              type: integer
+            generation_time_seconds:
+              type: number
+        version:
+          type: integer
+        status:
+          type: string
+          enum: [draft, published, archived]
+        created_at:
+          type: string
+          format: date-time
+        updated_at:
+          type: string
+          format: date-time
+
+    ContentSummary:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        type:
+          type: string
+        title:
+          type: string
+        topic:
+          type: string
+        difficulty_level:
+          type: string
+        status:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+
+    ContentVersion:
+      type: object
+      properties:
+        version:
+          type: integer
+        content_snapshot:
+          type: object
+        changed_at:
+          type: string
+          format: date-time
+        change_summary:
+          type: string
+
+    ExportResponse:
+      type: object
+      properties:
+        export_id:
+          type: string
+          format: uuid
+        status:
+          type: string
+          enum: [pending, processing, completed, failed]
+          example: "pending"
+        estimated_time_seconds:
+          type: integer
+          example: 5
+
+    ExportFile:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        content_id:
+          type: string
+          format: uuid
+        format:
+          type: string
+          enum: [pdf, docx, txt]
+        file_size:
+          type: integer
+          description: File size in bytes
+        status:
+          type: string
+          enum: [pending, completed, failed]
+        download_url:
+          type: string
+          description: Pre-signed R2 URL (1-hour expiration)
+          example: "https://edai-content.r2.dev/users/{user_id}/exports/{file}.pdf?..."
+        created_at:
+          type: string
+          format: date-time
+        expires_at:
+          type: string
+          format: date-time
+          description: File deletion date (90 days)
+
+    Error:
+      type: object
+      properties:
+        error:
+          type: string
+          example: "Validation error"
+        message:
+          type: string
+          example: "Email already registered"
+        code:
+          type: string
+          example: "EMAIL_EXISTS"
+        details:
+          type: object
+
+  responses:
+    BadRequest:
+      description: Invalid request parameters
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+
+    Unauthorized:
+      description: Missing or invalid authentication token
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+
+    NotFound:
+      description: Resource not found
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+
+    RateLimitExceeded:
+      description: Rate limit exceeded
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+          example:
+            error: "Rate limit exceeded"
+            message: "Maximum 10 generations per hour. Try again in 45 minutes."
+            code: "RATE_LIMIT_EXCEEDED"

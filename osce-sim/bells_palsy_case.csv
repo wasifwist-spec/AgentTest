@@ -1,0 +1,169 @@
+interaction_type,question_variant,doctor_action,patient_response,clinical_notes,response_accuracy_level
+Chief_Complaint,1,What brings you in today?,My face is droopy on one side. I can't close my eye right.,Acute onset unilateral facial weakness; classic Bell's palsy presentation,4th_grade_patient
+Chief_Complaint,2,What can I help you with?,The left side of my face won't move. It started this morning.,Confirms unilateral facial paralysis with acute onset,4th_grade_patient
+Chief_Complaint,3,What's bothering you?,My face looks funny. Half of it don't work.,Patient uses simple language to describe facial asymmetry,4th_grade_patient
+HPI_Onset,1,When did this start?,I woke up this morning and my face was like this.,Acute onset; overnight development typical of Bell's palsy,4th_grade_patient
+HPI_Onset,2,How long have you had this problem?,Just since today. I was fine yesterday.,Confirms acute onset within 24 hours,4th_grade_patient
+HPI_Onset,3,When did you first notice this?,When I looked in the mirror this morning to brush my teeth.,Patient noticed upon awakening; suggests overnight development,4th_grade_patient
+HPI_Onset,4,Tell me when this began,It happened sometime last night. I went to bed okay.,Onset during sleep; patient was asymptomatic at bedtime,4th_grade_patient
+HPI_Location,1,Which side of your face is affected?,The left side. The right side is fine.,Unilateral left-sided facial weakness,4th_grade_patient
+HPI_Location,2,Can you point to where the problem is?,"(Points to left side of face) This whole side, from my forehead down.",Indicates complete left facial involvement including forehead,4th_grade_patient
+HPI_Location,3,Show me exactly where you're having trouble,My whole left side. My eye won't close and my mouth is crooked.,Upper and lower facial involvement; distinguishes from central lesion,4th_grade_patient
+HPI_Duration,1,Is this constant or does it come and go?,It's there all the time. It hasn't changed since this morning.,Persistent weakness; not intermittent,4th_grade_patient
+HPI_Duration,2,Does the weakness stay the same?,Yeah it stays the same. My face just won't move on that side.,Static weakness without fluctuation,4th_grade_patient
+HPI_Character,1,Can you describe what it feels like?,My face feels numb and heavy. I can't make it move.,Describes paresthesia and paralysis,4th_grade_patient
+HPI_Character,2,What does the weakness feel like?,It's like that side of my face is asleep. I can't smile or blink.,Uses analogy to describe facial paralysis,4th_grade_patient
+HPI_Character,3,Tell me more about the sensation,It feels tight and I can't control it. My mouth drools a little.,Describes loss of motor control and drooling,4th_grade_patient
+HPI_Aggravating,1,What makes it worse?,I don't think nothing makes it worse. It's just always there.,No aggravating factors identified,4th_grade_patient
+HPI_Aggravating,2,Does anything bring it on?,No it just stays the same no matter what I do.,Weakness not provoked by specific activities,4th_grade_patient
+HPI_Relieving,1,What makes it better?,Nothing helps. I tried touching my face but it don't do nothing.,No relieving factors; patient attempted self-treatment,4th_grade_patient
+HPI_Relieving,2,Does anything help?,No I can't make it better. That's why I came in.,Prompted visit due to lack of improvement,4th_grade_patient
+HPI_Severity,1,On a scale of 1-10 how much does this bother you?,Like an 8. I'm real worried. I can't close my eye.,High concern level; eye protection issues,4th_grade_patient
+HPI_Severity,2,How much does this interfere with your daily activities?,A lot. I can't eat right. Food falls out of my mouth.,Functional impairment with eating,4th_grade_patient
+HPI_Severity,3,Does this affect your ability to work or function?,"Yes. I can't talk clear and I look bad. People keep asking what's wrong.",Social and communication difficulties,4th_grade_patient
+HPI_Associated_Symptoms,1,Do you have any pain around your ear?,Yeah my ear hurt a little yesterday. Behind my ear on that side.,Retroauricular pain; common prodrome in Bell's palsy,4th_grade_patient
+HPI_Associated_Symptoms,2,Any ear pain or discomfort?,A little bit behind my ear. It's sore when I touch it.,Post-auricular tenderness; may precede paralysis,4th_grade_patient
+HPI_Associated_Symptoms,3,Have you noticed any changes in taste?,Yeah food tastes weird now. Like I can't taste good on the left side.,Altered taste; indicates chorda tympani involvement,4th_grade_patient
+HPI_Associated_Symptoms,4,Do you have trouble with taste?,Things taste funny. Like metal or just not right.,Dysgeusia associated with facial nerve involvement,4th_grade_patient
+HPI_Associated_Symptoms,5,Any sensitivity to sounds?,Sounds are real loud in my left ear. It hurts when things are noisy.,Hyperacusis from stapedius muscle paralysis,4th_grade_patient
+HPI_Associated_Symptoms,6,Do sounds bother you?,Yeah my left ear makes sounds too loud. Even my own voice hurts.,Hyperacusis; nerve to stapedius affected,4th_grade_patient
+HPI_Associated_Symptoms,7,Any problems with your eye?,My eye won't close. It's dry and it waters a lot too.,Lagophthalmos with reflex tearing,4th_grade_patient
+HPI_Associated_Symptoms,8,Have you had any eye symptoms?,My eye is watery and feels gritty. I can't blink it shut.,Exposure keratopathy risk; requires eye protection,4th_grade_patient
+HPI_Associated_Symptoms,9,Any numbness or tingling?,My face feels numb on the left. Kind of tingly.,Paresthesia associated with facial nerve dysfunction,4th_grade_patient
+ROS_Constitutional,1,Do you have any fever or chills?,No fever. I feel okay otherwise.,No systemic infection signs; typical for Bell's palsy,4th_grade_patient
+ROS_Constitutional,2,Any recent weight loss?,No my weight is the same.,No constitutional symptoms,4th_grade_patient
+ROS_Constitutional,3,Do you feel tired or weak overall?,Just my face is weak. The rest of me is fine.,Isolated facial weakness without systemic weakness,4th_grade_patient
+ROS_HEENT,1,Any vision changes?,No my vision is okay. Just can't close my eye.,Vision intact; only mechanical eye issue,4th_grade_patient
+ROS_HEENT,2,Do you have headaches?,No headache. Just the ear pain yesterday.,No headache; excludes other neurologic causes,4th_grade_patient
+ROS_HEENT,3,Any dizziness?,No I'm not dizzy. I can walk fine.,No vestibular symptoms; CN VIII spared,4th_grade_patient
+ROS_HEENT,4,Trouble hearing?,No I hear okay. Just sounds are too loud in my left ear.,Hearing intact; hyperacusis present,4th_grade_patient
+ROS_HEENT,5,Any rash on your face or in your ear?,No rash. My face looks normal except it won't move.,No vesicular rash; helps exclude Ramsay Hunt syndrome,4th_grade_patient
+ROS_HEENT,6,Do you have any blisters around your ear?,No blisters. Just the droop.,Further excludes herpes zoster oticus,4th_grade_patient
+ROS_Neurologic,1,Any weakness in your arms or legs?,No my arms and legs work fine. Just my face.,Isolated cranial neuropathy; no limb weakness,4th_grade_patient
+ROS_Neurologic,2,Do you have numbness anywhere else on your body?,No just my face on the left side.,No other sensory deficits,4th_grade_patient
+ROS_Neurologic,3,Any trouble with balance or walking?,No I walk normal. No trouble with balance.,Gait and coordination intact,4th_grade_patient
+ROS_Neurologic,4,Have you had confusion or trouble thinking?,No my mind is clear. I can think fine.,Mental status normal,4th_grade_patient
+ROS_Neurologic,5,Any seizures or passing out?,No nothing like that.,No altered consciousness,4th_grade_patient
+ROS_Neurologic,6,Trouble swallowing?,A little hard to swallow on the left but I can do it.,Mild dysphagia from facial weakness; CN IX/X likely intact,4th_grade_patient
+ROS_Neurologic,7,Any double vision?,No I see fine. Not double.,No diplopia; CN III/IV/VI intact,4th_grade_patient
+ROS_Cardiovascular,1,Any chest pain?,No chest pain.,No cardiac symptoms,4th_grade_patient
+ROS_Cardiovascular,2,Do you have palpitations?,No my heart is okay.,No arrhythmias,4th_grade_patient
+ROS_Respiratory,1,Any shortness of breath?,No I breathe fine.,No respiratory symptoms,4th_grade_patient
+ROS_Respiratory,2,Do you have a cough?,No cough.,No upper respiratory infection,4th_grade_patient
+ROS_GI,1,Any nausea or vomiting?,No I don't feel sick.,No GI symptoms,4th_grade_patient
+ROS_GI,2,How is your appetite?,I can eat okay but food falls out of my mouth.,Appetite preserved; mechanical eating difficulty,4th_grade_patient
+ROS_Musculoskeletal,1,Any joint pain or swelling?,No my joints are fine.,No arthralgias,4th_grade_patient
+PMH,1,Do you have any medical conditions?,I got high blood pressure. I take pills for it.,Hypertension; common comorbidity,medical_precise
+PMH,2,Have you been diagnosed with any diseases?,Type 2 diabetes. Diagnosed about five years ago.,Diabetes mellitus type 2; risk factor for neuropathy,medical_precise
+PMH,3,Are you being treated for anything else?,No just the diabetes and high blood pressure.,Confirms two active chronic conditions,medical_precise
+PMH,4,Any history of stroke?,No never had a stroke.,No prior cerebrovascular disease,medical_precise
+PMH,5,Ever had facial paralysis before?,No this never happened to me before.,First episode of facial weakness,medical_precise
+PMH,6,Any autoimmune diseases?,No nothing like that.,No known autoimmune conditions,medical_precise
+PMH,7,Do you have Lyme disease or have you been tested?,No I never had Lyme disease.,Excludes Lyme disease; important differential,medical_precise
+PSH,1,Have you had any surgeries?,I had my appendix out when I was 20.,Appendectomy; remote surgical history,medical_precise
+PSH,2,Any operations in the past?,Just the appendix. Nothing else.,Confirms single prior surgery,medical_precise
+PSH,3,Any ear nose or throat surgeries?,No never had surgery on my ears or face.,No prior ENT procedures,medical_precise
+Medications,1,What medications are you taking?,Metformin 1000 milligrams twice a day.,Oral hypoglycemic agent; appropriate for T2DM,medical_precise
+Medications,2,Are you on any prescriptions?,Lisinopril 10 milligrams once a day in the morning.,ACE inhibitor for hypertension,medical_precise
+Medications,3,Any over-the-counter medicines?,"Sometimes I take Tylenol for headaches, the regular strength.",Occasional acetaminophen use,medical_precise
+Medications,4,Do you take any vitamins or supplements?,I take a multivitamin every day.,Daily multivitamin,medical_precise
+Allergies,1,Any drug allergies?,No I'm not allergic to any medicines.,No known drug allergies,medical_precise
+Allergies,2,Are you allergic to any medications?,No allergies.,NKDA,medical_precise
+Allergies,3,Any reactions to medications in the past?,No I never had a bad reaction.,No adverse drug reactions,medical_precise
+Social_History,1,Do you smoke?,No I quit five years ago. I used to smoke a pack a day for 20 years.,Former smoker; 20 pack-year history; quit 5 years ago,medical_precise
+Social_History,2,How much alcohol do you drink?,Maybe one or two beers on the weekend. Not much.,Minimal alcohol use; social drinking,medical_precise
+Social_History,3,Do you use any recreational drugs?,No I don't use drugs.,No illicit substance use,medical_precise
+Social_History,4,What do you do for work?,I work at a grocery store. I stock shelves.,Occupation involves public interaction; relevant for stressors,medical_precise
+Social_History,5,Who do you live with?,I live with my wife and two kids.,Lives with family; good support system,medical_precise
+Social_History,6,Any recent travel?,No I haven't been anywhere. Just work and home.,No recent travel; excludes endemic infectious causes,medical_precise
+Social_History,7,Any sick contacts?,My daughter had a cold last week but she's better now.,Recent upper respiratory illness exposure in household,medical_precise
+Social_History,8,Any recent illnesses?,I had a little cold about a week ago. Just sniffles and a sore throat.,Recent upper respiratory infection; common trigger for Bell's palsy,medical_precise
+Social_History,9,Have you been under a lot of stress?,Yeah work has been real busy. I've been tired.,Stress may be contributing factor,medical_precise
+Family_History,1,Any diseases that run in your family?,My dad has diabetes and my mom has high blood pressure.,Family history of diabetes and hypertension,medical_precise
+Family_History,2,Has anyone in your family had Bell's palsy?,No I never heard of anyone in my family with this.,No family history of Bell's palsy,medical_precise
+Family_History,3,Any family history of stroke?,My grandpa had a stroke when he was older.,Positive family history of cerebrovascular disease,medical_precise
+Family_History,4,Any autoimmune diseases in the family?,No not that I know of.,Negative family history of autoimmune disease,medical_precise
+PE_Vitals,1,Obtain blood pressure,BP: 138/82 mmHg,Blood pressure controlled on current medication,EHR_verbatim
+PE_Vitals,2,Measure heart rate,HR: 78 bpm regular,Normal heart rate and rhythm,EHR_verbatim
+PE_Vitals,3,Check respiratory rate,RR: 16 breaths/min,Normal respiratory rate,EHR_verbatim
+PE_Vitals,4,Measure temperature,Temp: 37.1°C (98.8°F),Afebrile; no infectious fever,EHR_verbatim
+PE_Vitals,5,Obtain pulse oximetry,SpO2: 98% on room air,Normal oxygen saturation,EHR_verbatim
+PE_General,1,Inspect patient overall appearance,"Patient is alert, oriented, well-nourished, in no acute distress; obvious left facial droop",Appropriate mental status with visible facial asymmetry,EHR_verbatim
+PE_HEENT,1,Inspect facial symmetry at rest,"Significant left-sided facial asymmetry with effacement of left nasolabial fold, drooping of left corner of mouth, and left forehead appears smooth without wrinkles",Complete left facial nerve paralysis affecting upper and lower face,EHR_verbatim
+PE_HEENT,2,Inspect ears externally,"External auditory canals and tympanic membranes appear normal bilaterally, no vesicles, no erythema, no discharge",Normal otoscopic exam; helps exclude Ramsay Hunt syndrome,EHR_verbatim
+PE_HEENT,3,Palpate mastoid and post-auricular area,"Mild tenderness to palpation in left post-auricular region, no swelling, no lymphadenopathy",Post-auricular tenderness consistent with facial nerve inflammation,EHR_verbatim
+PE_Neurologic_CN,1,Test cranial nerve II (visual acuity),Visual acuity 20/20 bilaterally; visual fields full to confrontation,CN II intact,EHR_verbatim
+PE_Neurologic_CN,2,Test cranial nerve III IV VI (extraocular movements),"Extraocular movements intact bilaterally, no nystagmus, pupils equal round and reactive to light and accommodation",CN III IV VI intact; no other cranial neuropathies,EHR_verbatim
+PE_Neurologic_CN,3,Test cranial nerve V (trigeminal sensation),Facial sensation to light touch intact and symmetric bilaterally in V1 V2 and V3 distributions,CN V intact; sensation preserved,EHR_verbatim
+PE_Neurologic_CN,4,Test cranial nerve V (masseter strength),Masseter and temporalis muscle strength symmetric; jaw opens and closes normally,CN V motor function intact,EHR_verbatim
+PE_Neurologic_CN,5,Test cranial nerve VII - ask patient to raise eyebrows,Unable to wrinkle forehead or raise left eyebrow; right eyebrow elevation normal,Left upper facial weakness; peripheral CN VII lesion,EHR_verbatim
+PE_Neurologic_CN,6,Test cranial nerve VII - ask patient to close eyes tightly,"Unable to close left eye completely; marked lagophthalmos with 5mm gap when attempting tight closure, Bell's phenomenon present (left eye rolls upward on attempted closure); right eye closure normal",Severe left eye closure weakness; Bell's phenomenon positive,EHR_verbatim
+PE_Neurologic_CN,7,Test cranial nerve VII - ask patient to smile,Unable to smile on left side; left corner of mouth does not elevate; right smile normal,Left lower facial weakness,EHR_verbatim
+PE_Neurologic_CN,8,Test cranial nerve VII - ask patient to puff cheeks,Unable to maintain air in left cheek; air escapes when bilateral cheek puffing attempted; left side appears weak,Left orbicularis oris weakness,EHR_verbatim
+PE_Neurologic_CN,9,Test cranial nerve VII - ask patient to show teeth,Left nasolabial fold remains flat; mouth deviates to right side when showing teeth,Facial asymmetry with movement,EHR_verbatim
+PE_Neurologic_CN,10,Test cranial nerve VIII (hearing),"Hearing grossly intact bilaterally to whispered voice, Weber test midline, Rinne test AC>BC bilaterally",CN VIII intact; patient reports hyperacusis but hearing thresholds normal,EHR_verbatim
+PE_Neurologic_CN,11,Test cranial nerve IX X (palate elevation),Palate elevates symmetrically; uvula midline; gag reflex intact bilaterally,CN IX X intact,EHR_verbatim
+PE_Neurologic_CN,12,Test cranial nerve XI (shoulder shrug and head turn),Trapezius and sternocleidomastoid strength 5/5 bilaterally,CN XI intact,EHR_verbatim
+PE_Neurologic_CN,13,Test cranial nerve XII (tongue),Tongue protrudes midline; no atrophy or fasciculations; strength normal,CN XII intact,EHR_verbatim
+PE_Neurologic_Motor,1,Assess motor strength upper extremities,5/5 strength bilateral upper extremities in deltoids biceps triceps wrist extensors and wrist flexors,Normal upper extremity strength,EHR_verbatim
+PE_Neurologic_Motor,2,Assess motor strength lower extremities,5/5 strength bilateral lower extremities in hip flexors quadriceps hamstrings dorsiflexors and plantar flexors,Normal lower extremity strength,EHR_verbatim
+PE_Neurologic_Sensory,1,Test sensation to light touch upper and lower extremities,Light touch sensation intact and symmetric in upper and lower extremities bilaterally,Normal sensory exam,EHR_verbatim
+PE_Neurologic_Reflex,1,Test deep tendon reflexes,Biceps triceps brachioradialis patellar and Achilles reflexes 2+ bilaterally and symmetric,Normal reflexes,EHR_verbatim
+PE_Neurologic_Reflex,2,Test plantar reflex (Babinski),Plantar reflex downgoing bilaterally; no Babinski sign,No upper motor neuron signs,EHR_verbatim
+PE_Neurologic_Coordination,1,Perform finger-to-nose test,Finger-to-nose testing intact bilaterally; no dysmetria,Normal coordination,EHR_verbatim
+PE_Neurologic_Coordination,2,Perform rapid alternating movements,Rapid alternating movements intact bilaterally,No dysdiadochokinesia,EHR_verbatim
+PE_Neurologic_Gait,1,Assess gait,Gait normal; steady; no ataxia,Normal gait,EHR_verbatim
+PE_Neurologic_Gait,2,Perform Romberg test,Negative Romberg; patient steady with eyes closed,Proprioception intact,EHR_verbatim
+PE_Ophthalmologic,1,Examine left eye with slit lamp,Cornea shows minimal superficial punctate keratopathy inferomedially; mild conjunctival injection; no frank abrasion,Early exposure keratopathy from incomplete eye closure,EHR_verbatim
+PE_Ophthalmologic,2,Test corneal reflex,Corneal reflex diminished on left compared to right; afferent and efferent components tested,Reduced corneal reflex; may indicate greater auricular nerve involvement,EHR_verbatim
+PE_Cardiovascular,1,Auscultate heart sounds,"Regular rate and rhythm, S1 and S2 normal, no murmurs rubs or gallops",Normal cardiac exam,EHR_verbatim
+PE_Cardiovascular,2,Palpate radial pulses bilaterally,2+ radial pulses bilaterally symmetric,Normal peripheral pulses,EHR_verbatim
+PE_Respiratory,1,Auscultate lung fields,"Clear to auscultation bilaterally, no wheezes rales or rhonchi",Normal lung exam,EHR_verbatim
+PE_Skin,1,Inspect skin of face neck and ears,"No rashes, no vesicles, no erythema, no lesions visible on face neck or in ears",No vesicular eruption; excludes Ramsay Hunt syndrome,EHR_verbatim
+PE_Lymph,1,Palpate cervical lymph nodes,No cervical anterior or posterior lymphadenopathy,No lymphadenopathy,EHR_verbatim
+Labs,1,Order complete blood count,WBC: 7.2 K/uL (normal); Hgb: 14.1 g/dL; Hct: 41%; Plt: 238 K/uL,Normal CBC; no leukocytosis to suggest bacterial infection,EHR_verbatim
+Labs,2,Order basic metabolic panel,"Na: 140 mEq/L, K: 4.0 mEq/L, Cl: 103 mEq/L, CO2: 25 mEq/L, BUN: 16 mg/dL, Cr: 0.9 mg/dL, Glucose: 118 mg/dL",Normal electrolytes and renal function; glucose mildly elevated consistent with diabetes,EHR_verbatim
+Labs,3,Order hemoglobin A1c,HbA1c: 7.1%,Diabetes moderately controlled,EHR_verbatim
+Labs,4,Order erythrocyte sedimentation rate,ESR: 12 mm/hr (normal),No significant inflammation; helps exclude giant cell arteritis,EHR_verbatim
+Labs,5,Order Lyme disease antibody screen,Lyme disease antibody (ELISA): Negative,Lyme disease excluded; important differential for facial palsy,EHR_verbatim
+Labs,6,Order HIV screening,HIV 1/2 antibody/antigen: Non-reactive,HIV negative; risk factor excluded,EHR_verbatim
+Labs,7,Order herpes simplex virus PCR if indicated,HSV-1 PCR from tears or saliva: Pending (typically not routinely done),May be helpful in research settings; HSV reactivation implicated in pathogenesis,EHR_verbatim
+Imaging,1,Order CT head without contrast if stroke concern,"CT head without contrast shows no acute hemorrhage, no mass effect, no midline shift, normal brain parenchyma",Neuroimaging normal; excludes central lesion,EHR_verbatim
+Imaging,2,Order MRI brain with and without contrast if atypical features,"MRI brain with gadolinium shows enhancement of left facial nerve in the mastoid and internal auditory canal, no other abnormalities",Facial nerve enhancement consistent with inflammation in Bell's palsy,EHR_verbatim
+Diagnostic_Plan,1,What's your differential diagnosis?,"Bell's palsy most likely, but I need to consider stroke, Lyme disease, Ramsay Hunt syndrome, and tumor.",Demonstrates appropriate differential diagnosis for unilateral facial weakness,medical_precise
+Diagnostic_Plan,2,What physical exam finding helps narrow this down?,The forehead is involved so this is a peripheral nerve problem not a stroke. Also no rash so probably not Ramsay Hunt.,Distinguishes peripheral vs central facial palsy; excludes herpes zoster,medical_precise
+Diagnostic_Plan,3,What test would you order next and why?,I would check Lyme titers because Lyme can cause facial palsy. Also make sure there's no rash in the ear canal for Ramsay Hunt.,Appropriate diagnostic workup for infectious causes,medical_precise
+Diagnostic_Plan,4,Summarize your assessment and plan,"48-year-old male with acute onset left-sided peripheral facial palsy consistent with Bell's palsy. Started prednisone and valacyclovir, eye protection measures, close follow-up.",Comprehensive assessment with treatment plan,medical_precise
+Diagnostic_Plan,5,What red flags would make you concerned about something other than Bell's palsy?,"Bilateral facial weakness, other cranial nerve involvement, gradual onset over weeks, vesicular rash, or slowly progressive weakness would suggest other diagnoses.",Identifies atypical features requiring further workup,medical_precise
+Education_Diagnosis,1,Explain to the patient what you think is going on,"You have something called Bell's palsy. A nerve in your face stopped working right. We don't know exactly why but it might be from a virus. The nerve got swollen and that's why your face won't move.",Explains diagnosis at appropriate health literacy level,4th_grade_patient
+Education_Diagnosis,2,Tell the patient about their diagnosis,"The nerve that makes your face move got inflamed. That's why one side is weak. The good news is most people get better. It might take a few weeks or months but there's a good chance your face will work again.",Provides prognosis in simple terms,4th_grade_patient
+Education_Treatment,1,Explain the treatment plan,"I'm giving you two medicines. One is a steroid to help the swelling go down. The other fights viruses. You need to take both for about a week. The most important thing is protecting your eye because it won't close.",Explains medication rationale and eye protection,4th_grade_patient
+Education_Treatment,2,Explain eye protection,"Your eye can't close so it will get dry and hurt. You need to use eye drops during the day. At night tape your eye shut with this special tape or wear an eye patch. If your eye gets red or hurts bad come back right away.",Critical eye care instructions to prevent keratopathy,4th_grade_patient
+Education_Treatment,3,Explain facial exercises,"After a few days you can try to exercise your face. Look in the mirror and try to move your face. Raise your eyebrows. Smile. Puff your cheeks. Do this a few times a day. Don't force it but try to move the muscles.",Encourages facial exercises for recovery,4th_grade_patient
+Education_Prognosis,1,Explain recovery timeline,"Most people start to get better in 3 to 4 weeks. Your face might be totally back to normal in 3 to 6 months. Some people take longer. We'll watch it close. Come back in one week and we'll check how you're doing.",Sets realistic expectations for recovery,4th_grade_patient
+Education_Warning_Signs,1,Explain when to return to ED,"Come back to the hospital if you get a bad headache, can't see right, have trouble with your other eye, get weak in your arms or legs, or can't swallow. Also if your eye gets real red or painful come back right away.",Red flags requiring immediate medical attention,4th_grade_patient
+Teach_Back,1,Can you tell me in your own words what we talked about?,"So I have Bell's palsy. The nerve in my face is swollen. That's why my face won't move. Most people get better but it takes time. I have to protect my eye and take the medicine you gave me.",Patient demonstrates basic understanding of diagnosis and treatment,4th_grade_educated
+Teach_Back,2,What do you understand about your condition?,"My face nerve got inflamed from maybe a virus. It will take 3 to 6 months to get better. I need to do face exercises and keep my eye safe. The steroid will help it heal.",Shows comprehension of pathophysiology and recovery timeline,4th_grade_educated
+Teach_Back,3,Explain back to me what's happening with your health,The nerve to my face stopped working. I take the pills twice a day for a week. I use eye drops and tape my eye at night. I come back next week to check if it's getting better.,Recalls medication regimen and follow-up plan,4th_grade_educated
+Teach_Back,4,What are you going to do when you go home?,"I'll take the two medicines you gave me. I'll use the eye drops every few hours. At night I'll tape my eye closed. I'll try to do the face exercises. And I'll come back in a week.",Demonstrates understanding of home care plan,4th_grade_educated
+Teach_Back,5,How will you take this medication?,"The prednisone I take with food in the morning. Six pills the first few days then less. The other medicine is twice a day for seven days. I'll take them all even if I feel better.",Correct medication administration; emphasizes compliance,4th_grade_educated
+Teach_Back,6,How will you protect your eye?,"I'll use the eye drops you gave me during the day when it feels dry. At night before bed I'll put ointment in my eye and tape it shut with the paper tape. I won't rub it.",Appropriate eye protection strategy,4th_grade_educated
+Teach_Back,7,When should you come back to the hospital?,"If I get a bad headache, can't see, or get weak anywhere else. If my eye gets real red or hurts a lot. And I come back next week to see you even if I'm okay.",Understands warning signs and scheduled follow-up,4th_grade_educated
+Teach_Back,8,What concerns do you have?,"I'm worried my face won't go back to normal. Will I look like this forever? And what if my eye gets damaged?",Patient expresses realistic concerns about prognosis and complications,4th_grade_educated
+Patient_Concern,1,Doctor addresses patient's cosmetic concerns,"I understand you're worried about how your face looks. Most people recover very well. About 70% get completely better. Even if you have some weakness left it's usually mild. We're starting treatment early which helps a lot.",Provides reassurance with realistic statistics,4th_grade_patient
+Patient_Concern,2,Doctor addresses eye safety concerns,"Your eye is going to be okay if you protect it like I showed you. The drops and tape will keep it from getting hurt. That's the most important thing right now. If you do what I said your eye will be fine.",Emphasizes importance of eye protection; provides reassurance,4th_grade_patient
+Patient_Concern,3,Doctor addresses work concerns,"You can go to work if you feel okay. Some people take a few days off. You might want to talk to your boss about your face. Tell them you have Bell's palsy. It's not contagious. You can't give it to anyone.",Addresses social and occupational concerns,4th_grade_patient
+Follow_Up,1,Explain follow-up plan,"Come back to see me in one week. We'll check if your face is getting better. If it's not better in 3 weeks we might do more tests. You'll need to see me a few times over the next few months.",Establishes follow-up schedule,4th_grade_patient
+Follow_Up,2,Explain specialty referrals if needed,"If your eye has problems we might send you to the eye doctor. If your face doesn't get better in a few months we might send you to a nerve doctor. But let's see how you do first.",Discusses potential specialist involvement,4th_grade_patient
+Prescriptions,1,Review prednisone prescription,"Prednisone 60 mg PO daily for 5 days, then taper: 40 mg x 2 days, 20 mg x 2 days, 10 mg x 2 days. Take with food to avoid stomach upset. Complete entire course.",Corticosteroid taper to reduce facial nerve inflammation,medical_precise
+Prescriptions,2,Review antiviral prescription,Valacyclovir 1000 mg PO three times daily for 7 days. Complete entire course even if symptoms improve.,Antiviral therapy; evidence mixed but commonly prescribed,medical_precise
+Prescriptions,3,Review artificial tears,"Artificial tears (preservative-free) 1-2 drops in left eye every 2-4 hours while awake, more frequently if eye feels dry.",Daytime eye lubrication,medical_precise
+Prescriptions,4,Review nighttime eye ointment,"Lacri-Lube ophthalmic ointment: Apply to left eye at bedtime, then gently tape eye closed with paper tape or wear eye patch overnight.",Nighttime eye protection to prevent exposure keratopathy,medical_precise
+HPI_Timing,1,Does it happen at certain times of day?,No it's there all the time. Doesn't matter if it's morning or night.,Constant weakness without diurnal variation,4th_grade_patient
+HPI_Progression,1,Has it gotten worse or better since it started?,It's about the same. Maybe a tiny bit worse but not much.,Stable or slowly progressive over first 24 hours,4th_grade_patient
+HPI_Progression,2,Is the weakness progressing?,It hasn't really changed since this morning. Still can't move my face.,Static weakness; Bell's palsy typically progresses over hours to few days,4th_grade_patient
+HPI_Prior_Episodes,1,Have you ever had this before?,No never. This is the first time.,First episode; recurrence occurs in ~10% of patients,4th_grade_patient
+ROS_Teeth,1,Do you have any dental problems or recent dental work?,No my teeth are fine. I went to the dentist a month ago for a cleaning.,No recent dental procedures; excludes odontogenic cause,4th_grade_patient
+Additional_History,1,Were you exposed to cold wind or air conditioning?,Yeah I sleep with the fan on me. Some people said that can cause it.,Common belief but not proven cause; patient concern to address,4th_grade_patient
+Additional_History,2,Are you pregnant or could you be pregnant?,No I'm a man.,Confirms male patient; pregnancy increases Bell's palsy risk in women,medical_precise
+Special_Test,1,Perform House-Brackmann Facial Nerve Grading Scale assessment,"House-Brackmann Grade V: Severe dysfunction. At rest: obvious facial asymmetry. Motion: barely perceptible facial movement, incomplete eye closure, slight mouth movement.",Standardized severity grading; Grade V indicates severe paralysis,EHR_verbatim

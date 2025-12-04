@@ -1,0 +1,45 @@
+interaction_type,question_variant,doctor_action,patient_response,clinical_notes,response_accuracy_level
+Chief_Complaint,1,What brings you in today?,I got this real bad pain in my chest. It feels heavy like something is sitting on me.,Classic pressure-type chest pain; concerning for ACS,4th_grade_patient
+Chief_Complaint,2,What can I help you with?,My chest hurts bad. Started about an hour ago and won't go away.,Acute onset chest pain requiring urgent evaluation,4th_grade_patient
+Chief_Complaint,3,What's bothering you?,I feel like my chest is being squeezed. I'm scared it might be my heart.,Patient expressing concern for cardiac etiology,4th_grade_patient
+HPI_Onset,1,When did this start?,About an hour ago. I was just watching TV and it came on.,Onset at rest; concerning for unstable angina or NSTEMI,4th_grade_patient
+HPI_Onset,2,How long have you had this pain?,Maybe an hour or so. It started sudden-like.,Acute onset within past 1-2 hours,4th_grade_patient
+HPI_Onset,3,When did you first notice this?,I was sitting in my chair and it just hit me all of a sudden.,Sudden onset at rest,4th_grade_patient
+HPI_Location,1,Where exactly is the pain?,Right here in the middle of my chest. (Points to sternum),Substernal chest pain; classic location for cardiac,4th_grade_patient
+HPI_Location,2,Can you point to where it hurts?,"It's all across here. (Gestures across chest) Not just one spot.",Diffuse substernal pain; typical for ACS,4th_grade_patient
+HPI_Location,3,Show me where the pain is,Behind my breastbone mostly. Kind of all over the middle.,Retrosternal location,4th_grade_patient
+HPI_Radiation,1,Does the pain go anywhere else?,Yeah it goes down my left arm. My arm feels heavy and tingly.,Radiation to left arm; classic anginal pattern,4th_grade_patient
+HPI_Radiation,2,Does the pain spread anywhere?,It goes up to my jaw and down my arm on the left side.,Radiation to jaw and left arm; highly suggestive of ACS,4th_grade_patient
+HPI_Radiation,3,Is the pain only in your chest?,No it goes to my back too. Between my shoulder blades.,Posterior radiation; consider ACS or aortic dissection,4th_grade_patient
+HPI_Character,1,Can you describe the pain?,It feels like pressure. Like an elephant sitting on my chest.,Pressure-type pain; classic for cardiac ischemia,4th_grade_patient
+HPI_Character,2,What does the pain feel like?,It's a squeezing feeling. Heavy and tight.,Squeezing quality; anginal equivalent,4th_grade_patient
+HPI_Character,3,Tell me more about the sensation,It's not sharp. More like a heavy ache that won't let up.,Dull aching pressure; typical ischemic character,4th_grade_patient
+HPI_Severity,1,On a scale of 1-10 how bad is the pain?,It's like an 8. Maybe 9. Worst chest pain I ever had.,Severe intensity; warrants urgent evaluation,4th_grade_patient
+HPI_Severity,2,How severe is this pain?,Real bad. I almost called 911 but my wife drove me instead.,Severe enough to consider emergency services,4th_grade_patient
+HPI_Associated,1,Any shortness of breath?,Yeah I can't catch my breath good. Feel like I can't get enough air.,Dyspnea associated with chest pain; concerning for ACS,4th_grade_patient
+HPI_Associated,2,Do you feel nauseous?,Yeah my stomach feels sick. I almost threw up in the car.,Nausea; common autonomic symptom with MI,4th_grade_patient
+HPI_Associated,3,Are you sweating?,I'm sweating real bad. My shirt is soaked.,Diaphoresis; classic autonomic response to MI,4th_grade_patient
+HPI_Associated,4,Do you feel lightheaded?,Yeah I feel dizzy. Like I might pass out.,Lightheadedness; may indicate hemodynamic compromise,4th_grade_patient
+HPI_Associated,5,Any palpitations?,My heart is racing. Feels like it's pounding real hard.,Palpitations; possible arrhythmia with ischemia,4th_grade_patient
+HPI_Aggravating,1,Does anything make it worse?,Moving around makes it a little worse. It's better when I sit still.,Exertional component noted,4th_grade_patient
+HPI_Aggravating,2,What makes the pain worse?,Taking deep breaths don't change it much. It just hurts all the time.,Not pleuritic; more consistent with cardiac,4th_grade_patient
+HPI_Relieving,1,Does anything help the pain?,Nothing helps. I tried antacids but they didn't do nothing.,Antacids ineffective; less likely GERD,4th_grade_patient
+HPI_Relieving,2,Have you tried anything for the pain?,I took some Tums thinking it was heartburn but it didn't help.,No relief with antacids,4th_grade_patient
+HPI_Relieving,3,Does rest help?,Sitting still helps a little bit but it's still there.,Partial relief with rest; anginal pattern,4th_grade_patient
+PMH_Cardiac,1,Do you have any heart problems?,"I had a heart attack 3 years ago. Got a stent put in.",History of MI and PCI; high risk for recurrent ACS,4th_grade_patient
+PMH_Cardiac,2,Any history of heart disease?,My doctor says I got coronary artery disease. Take medicine for it.,Known CAD; established cardiovascular disease,4th_grade_patient
+PMH_Risk,1,Do you have high blood pressure?,Yeah I take pills for my blood pressure. Been on them for years.,Hypertension; major cardiac risk factor,4th_grade_patient
+PMH_Risk,2,Are you diabetic?,Yeah I got diabetes. Type 2. Been about 10 years now.,Diabetes mellitus; significant cardiovascular risk,4th_grade_patient
+PMH_Risk,3,Do you have high cholesterol?,Doc says my cholesterol is high. I take a statin for it.,Hyperlipidemia; cardiovascular risk factor,4th_grade_patient
+Social_Smoking,1,Do you smoke?,Yeah I smoke about a pack a day. Been smoking 30 years.,Active smoker 30 pack-years; major risk factor,4th_grade_patient
+Social_Smoking,2,Have you ever smoked?,I quit 5 years ago but I smoked for 25 years before that.,Former smoker with significant history,4th_grade_patient
+Family_History,1,Any heart disease in your family?,My dad died of a heart attack at 55. My brother had one too.,Strong family history of premature CAD,4th_grade_patient
+Family_History,2,Did anyone in your family have heart problems?,Yeah heart disease runs in my family. Mom had bypass surgery.,Positive family history for CAD,4th_grade_patient
+Medications,1,What medications do you take?,"Aspirin, metoprolol, lisinopril, and atorvastatin. Oh and metformin for my sugar.",On appropriate secondary prevention medications,4th_grade_patient
+Medications,2,Are you on any blood thinners?,Just the baby aspirin. 81 mg every day.,Aspirin for secondary prevention,4th_grade_patient
+Allergies,1,Any allergies to medications?,No allergies that I know of.,No known drug allergies,4th_grade_patient
+ROS_Constitutional,1,Any fever or chills?,No fever. I feel cold but I think it's cause I'm sweating.,Diaphoresis without fever,4th_grade_patient
+ROS_Neurologic,1,Any weakness or numbness?,No my arms and legs are fine. Just the chest pain and feeling sick.,No focal neurologic deficits,4th_grade_patient
+ROS_GI,1,Any abdominal pain?,No just my chest. Stomach is queasy but not painful.,Nausea without abdominal pain,4th_grade_patient
+PE_General,1,Can you take a deep breath for me?,It's hard to breathe deep. Doesn't really change the chest pain though.,Non-pleuritic; dyspnea present,4th_grade_patient
+PE_Vitals,1,Let me check your blood pressure,Okay doc. Is it high? It usually runs a little high.,Anticipating elevated BP; relevant to workup,4th_grade_patient
