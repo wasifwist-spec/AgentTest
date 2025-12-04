@@ -1,0 +1,44 @@
+interaction_type,question_variant,doctor_action,patient_response,clinical_notes,response_accuracy_level
+Chief_Complaint,1,What brings you in today?,I got this terrible headache. It's one of my bad ones. Been having these for years but this one is real bad.,Recurrent severe headache; likely migraine exacerbation,4th_grade_patient
+Chief_Complaint,2,What can I help you with?,My head is killing me. I get these headaches a lot but I ran out of my medicine.,Chronic headache disorder with medication access issue,4th_grade_patient
+Chief_Complaint,3,What's bothering you?,My head hurts so bad I can't see straight. The light is making it worse.,Headache with photophobia; migraine features,4th_grade_patient
+HPI_Onset,1,When did this start?,This morning when I woke up. But I felt a little off yesterday.,Prodrome followed by headache; classic migraine pattern,4th_grade_patient
+HPI_Onset,2,How long have you had this headache?,Started about 6 hours ago. It's been getting worse all day.,Progressive headache over hours; typical migraine,4th_grade_patient
+HPI_Onset,3,When did you first notice this?,I woke up with it. Sometimes I can feel them coming but this one surprised me.,Variable prodrome; woke with established headache,4th_grade_patient
+HPI_Location,1,Where exactly is the pain?,It's mostly on the right side. Right here behind my eye and temple.,Unilateral periorbital and temporal; classic migraine,4th_grade_patient
+HPI_Location,2,Can you point to where it hurts?,This whole right side of my head. (Traces from temple to back of head),Hemicranial distribution,4th_grade_patient
+HPI_Location,3,Is it on one side or both?,Just the right side. It's always the right side when I get these.,Consistent lateralization; supports migraine,4th_grade_patient
+HPI_Character,1,Can you describe the pain?,It's throbbing. Like my heart is beating in my head.,Pulsatile quality; classic migraine descriptor,4th_grade_patient
+HPI_Character,2,What does the pain feel like?,It pounds. Every heartbeat I feel it.,Pulsating synchronized with pulse,4th_grade_patient
+HPI_Character,3,Tell me more about the sensation,It's like pressure and pounding at the same time. Makes me sick to my stomach.,Throbbing with nausea,4th_grade_patient
+HPI_Severity,1,On a scale of 1-10 how bad is it?,It's a 9. I can barely open my eyes.,Severe intensity with photophobia,4th_grade_patient
+HPI_Severity,2,How severe is this headache?,Real bad. Worst one I've had in a while. I had to leave work early.,Disabling severity affecting function,4th_grade_patient
+HPI_Aggravating,1,What makes it worse?,Light makes it way worse. And noise. Had to turn off all the lights.,Photophobia and phonophobia,4th_grade_patient
+HPI_Aggravating,2,Does anything bring on the pain?,Moving around makes it pound more. Bending over is the worst.,Exacerbation with physical activity,4th_grade_patient
+HPI_Relieving,1,Does anything help the pain?,Laying down in a dark quiet room helps some. My medicine usually works but I'm out.,Rest in dark environment provides relief,4th_grade_patient
+HPI_Relieving,2,What makes it better?,I put a cold pack on my head. It helps a little bit.,Cold application for symptomatic relief,4th_grade_patient
+HPI_Associated,1,Any nausea or vomiting?,Yeah I threw up once. Feel like I might again.,Nausea and vomiting; migraine associated,4th_grade_patient
+HPI_Associated,2,Does light bother you?,Oh yeah. The light is killing me. Had to wear sunglasses inside.,Significant photophobia,4th_grade_patient
+HPI_Associated,3,Does sound bother you?,Yeah everything is too loud. Even normal talking hurts my head.,Phonophobia,4th_grade_patient
+HPI_Associated,4,Any visual changes before the headache?,Sometimes I see squiggly lines before my headaches. Not this time though.,History of visual aura but not with this episode,4th_grade_patient
+HPI_Associated,5,Any numbness or tingling?,No nothing like that. Just the headache and feeling sick.,No sensory aura symptoms,4th_grade_patient
+HPI_Associated,6,Any weakness?,No I can move everything fine. Just hurts to move cause it makes the pounding worse.,No motor symptoms,4th_grade_patient
+HPI_History,1,Have you had headaches like this before?,Yeah I've had migraines since I was a teenager. Usually get one or two a month.,Established migraine history since adolescence,4th_grade_patient
+HPI_History,2,How often do you get these headaches?,About twice a month usually. Sometimes more when I'm stressed.,Episodic migraine 2-4 per month,4th_grade_patient
+HPI_History,3,Is this headache different from your usual ones?,It's worse than usual but it's the same kind of headache. Same spot and everything.,Severe but typical pattern; no new features,4th_grade_patient
+Triggers,1,Do you know what triggers your headaches?,Stress and not sleeping good. Sometimes red wine gives me one.,Common migraine triggers identified,4th_grade_patient
+Triggers,2,Did anything trigger this one?,I've been real stressed at work. And I didn't sleep good last night.,Identifiable triggers for this episode,4th_grade_patient
+PMH,1,Any other medical problems?,No just the migraines. Been getting them for 20 years.,Migraine as primary medical issue,4th_grade_patient
+PMH,2,Any history of head injury?,No I never hurt my head bad or nothing.,No traumatic brain injury history,4th_grade_patient
+Medications,1,What medications do you take?,I usually take sumatriptan when I get a migraine. But I ran out.,Triptan use for abortive therapy,4th_grade_patient
+Medications,2,Does your medication usually work?,Yeah the sumatriptan usually knocks it out in an hour or two.,Good response to triptans,4th_grade_patient
+Family_History,1,Does anyone in your family get migraines?,Yeah my mom gets them too. And my sister.,Positive family history; genetic predisposition,4th_grade_patient
+ROS_Neuro,1,Any changes in vision right now?,Things are a little blurry but I think it's cause the light hurts so bad.,Mild visual disturbance likely from squinting,4th_grade_patient
+ROS_Neuro,2,Any confusion or memory problems?,No I can think fine. Just hurts to concentrate.,Cognition intact,4th_grade_patient
+ROS_Neuro,3,Any neck stiffness?,A little stiff but it's always like that when I get a headache.,Mild neck discomfort; common with migraine,4th_grade_patient
+ROS_Constitutional,1,Any fever?,No I don't have a fever. No chills or nothing.,Afebrile; no infection signs,4th_grade_patient
+Red_Flags,1,Is this the worst headache of your life?,It's real bad but I've had ones this bad before. It's my usual migraine just worse.,Not thunderclap; consistent with prior migraines,4th_grade_patient
+Red_Flags,2,Did this come on suddenly like a thunderclap?,No it built up over the morning. Started mild then got worse.,Gradual onset; not concerning for SAH,4th_grade_patient
+PE_Neuro,1,Can you follow my finger with your eyes?,Yeah I can do that. Hurts a little to move my eyes but I can.,Extraocular movements intact,4th_grade_patient
+PE_Neuro,2,Can you smile for me?,Yeah. (Smiles symmetrically),Facial symmetry preserved,4th_grade_patient
+PE_Neuro,3,Squeeze my fingers,Okay. (Squeezes equally bilaterally),Grip strength symmetric,4th_grade_patient
